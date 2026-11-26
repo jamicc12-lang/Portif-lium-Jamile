@@ -74,6 +74,10 @@ button {
   transition: color 0.3s;
 }
 
+.nav a[aria-current="page"] {
+  color: #8b795c;
+}
+
 .nav a:hover {
   color: #8b795c;
 }
