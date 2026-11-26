@@ -206,26 +206,13 @@ h2 em {
   position: relative;
 }
 
-.photo-placeholder {
-  background: var(--paper);
-  min-height: 430px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: var(--green);
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  object-position: center 35%;
   border: 1px solid rgba(32, 46, 41, 0.15);
-}
-
-.photo-placeholder span {
-  font-family: var(--font-title);
-  font-size: 100px;
-  color: #b5b8a9;
-}
-
-.photo-placeholder p {
-  font-size: 10px;
-  letter-spacing: 3px;
 }
 
 .photo-caption {
@@ -666,8 +653,8 @@ h2 em {
     max-width: 400px;
   }
 
-  .photo-placeholder {
-    min-height: 350px;
+  .hero-photo img {
+    height: 350px;
   }
 
   .hero-number {
